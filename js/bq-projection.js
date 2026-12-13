@@ -281,10 +281,14 @@
     modalDist.textContent = hit.data.dist;
     modalFinish.textContent = hit.data.finish;
     modalPace.textContent = paceToStr(hit.data.pace) + '/mi';
+    modal.hidden = false;
     modal.classList.add('bq-modal--open');
   });
 
-  const closeModal = () => modal.classList.remove('bq-modal--open');
+  const closeModal = () => {
+    modal.classList.remove('bq-modal--open');
+    modal.hidden = true;
+  };
   modal.addEventListener('click', closeModal);
   modalCard.addEventListener('click', (e) => e.stopPropagation());
   modalClose.addEventListener('click', closeModal);
