@@ -2,6 +2,18 @@
 
 Updates to [calvindaniel.com](https://calvindaniel.com), newest first.
 
+## [2026-12-14] — Kool Energy on the work page
+
+The live Kool Energy Technology site is now a client study, in the slot visitors see after Bachata Bakery.
+
+**Live:** https://calvindaniel.com/work/
+
+### Work
+
+- Added Kool Energy Technology: custom-coded commercial and residential HVAC site, with licensing up front and a service request that reaches the company.
+- Moved MLJ Signature Contracting to the last client slot.
+- Updated the work-page date and the agent summary of client work.
+
 ## [2026-11-12] — About story rewrite
 
 Tell visitors who Calvin is — Bronx roots, creative-to-code path, marathon grit — so they trust they'll get hard work if they reach out.
