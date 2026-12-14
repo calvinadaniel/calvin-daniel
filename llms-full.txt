@@ -1,6 +1,6 @@
 # Calvin Daniel — full site summary for AI agents
 
-Last updated: 2026-10-20
+Last updated: 2026-12-14
 Canonical site: https://calvindaniel.com/
 Machine-readable pricing: https://calvindaniel.com/pricing.md
 Short index: https://calvindaniel.com/llms.txt
@@ -32,10 +32,11 @@ Final quotes depend on scope. Contact: https://calvindaniel.com/contact/
 ## Client work (outcomes)
 
 - Bachata Bakery (https://bachatabakery.com/): custom storefront with scheduled presale window so a one-person kitchen controls demand.
-- MLJ Signature Contracting (https://mljsignature.com/): licensing and lead-safe certification up front; service-aware inquiry routing.
+- Kool Energy Technology (https://koolenergytechnology.com/): custom-coded HVAC site with licensing up front and a service request that reaches the company.
 - Gurvis Miner Dispute Resolution (https://minerdisputeresolution.com/): solo mediator site with custom intake to compete with larger firms.
 - Raquel Ariana (https://raquelariana.com/): mobile-first booking-inquiry site for a makeup artist across four states.
 - Gregory Duane (https://gregoryduane.com/): Squarespace commerce overhaul with checkout and fitting appointment booking.
+- MLJ Signature Contracting (https://mljsignature.com/): licensing and lead-safe certification up front; service-aware inquiry routing.
 
 ## Personal builds (proof of shipping, not client offers)
 
