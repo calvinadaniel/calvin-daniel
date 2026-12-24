@@ -39,8 +39,8 @@ Website prices go up with extra pages, integrations, or content writing. Fixed q
 - Bachata Bakery (https://bachatabakery.com/): custom storefront with scheduled presale window so a one-person kitchen in Delaware controls demand.
 - Kool Energy Technology (https://koolenergytechnology.com/): custom-coded site for a New York HVAC company, with licensing up front and a service request that reaches the company.
 - Gurvis Miner Dispute Resolution (https://minerdisputeresolution.com/): site for a solo mediator in Delaware, with custom intake to compete with larger firms.
-- Raquel Ariana (https://raquelariana.com/): mobile-first booking-inquiry site for a makeup artist across four states.
-- Gregory Duane (https://gregoryduane.com/): Squarespace commerce overhaul with checkout and fitting appointment booking.
+- Raquel Ariana (https://raquelariana.com/): mobile-first booking-inquiry site for a Delaware-based makeup artist serving four states.
+- Gregory Duane (https://gregoryduane.com/): Squarespace commerce overhaul for a New Jersey suit and bridal boutique, with checkout and fitting appointment booking.
 - MLJ Signature Contracting (https://mljsignature.com/): site for a New York contractor, with licensing and lead-safe certification up front; service-aware inquiry routing.
 
 ## Personal builds (proof of shipping, not client offers)

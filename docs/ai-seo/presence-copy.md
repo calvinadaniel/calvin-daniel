@@ -93,7 +93,7 @@ More work: https://calvindaniel.com/work/
 ```
 Booking-inquiry website for a makeup artist: mobile-first sessions across four states.
 
-Phone-browsing visitors were bouncing before they ever reached out.
+Raquel Ariana is a makeup artist based in Delaware. Phone-browsing visitors were bouncing before they ever reached out.
 
 I built a custom single-page site with services and pricing in a clean scroll, integrated booking-inquiry forms, and a visual identity aimed at bridal and event work.
 
@@ -108,7 +108,7 @@ More work: https://calvindaniel.com/work/
 ```
 Squarespace commerce + fitting appointments for a custom suit and bridal boutique.
 
-The boutique needed to sell online without looking like a generic ecommerce template.
+The New Jersey boutique needed to sell online without looking like a generic ecommerce template.
 
 I led a full custom design overhaul on Squarespace commerce: secure checkout plus appointment booking for tailored fittings and consultations.
 

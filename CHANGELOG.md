@@ -13,7 +13,7 @@ The site now says where I primarily work, in the words people and AI tools searc
 - Structured data lists Delaware, Greater Philadelphia, and Philadelphia ahead of the United States.
 - Clearer page titles for the homepage, about, contact, and work pages.
 - llms.txt, llms-full.txt, and pricing.md include the service area.
-- The site says I'm based in Delaware, and case studies name the client's location for Bachata Bakery, Gurvis Miner, Kool Energy, and MLJ Signature.
+- The site says I'm based in Delaware, and every client case study names the client's state.
 - Client count on the homepage corrected to 6.
 
 ## [2026-12-24] — New pricing
