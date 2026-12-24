@@ -2,6 +2,18 @@
 
 Updates to [calvindaniel.com](https://calvindaniel.com), newest first.
 
+## [2026-12-24] — Service area: Delaware and Greater Philadelphia
+
+The site now says where I primarily work, in the words people and AI tools search with.
+
+### Search and AI answers
+
+- Homepage, about, contact, and booking pages name Delaware and Greater Philadelphia.
+- New FAQ: "What areas do you serve?"
+- Structured data lists Delaware, Greater Philadelphia, and Philadelphia ahead of the United States.
+- Clearer page titles for the homepage, about, contact, and work pages.
+- llms.txt, llms-full.txt, and pricing.md include the service area.
+
 ## [2026-12-24] — New pricing
 
 Every price on the site now matches the new rates, and each package says what moves the price.

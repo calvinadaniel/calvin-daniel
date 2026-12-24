@@ -11,13 +11,13 @@ Publish as **LinkedIn feed posts** first (stronger for ChatGPT). Reuse the longe
 ### Headline (≤220 characters)
 
 ```
-Websites & booking automation for local service businesses | Custom-coded sites that turn visitors into booked jobs | Free 20-min site review
+Websites & booking automation for local service businesses in Delaware & Greater Philadelphia | Custom-coded sites that turn visitors into booked jobs | Free 20-min site review
 ```
 
 ### About (paste into LinkedIn About)
 
 ```
-I build custom websites and light automation for local service businesses — bakeries, contractors, mediators, beauty pros, and similar operators who need bookings and qualified leads, not another template.
+I build custom websites and light automation for local service businesses, primarily in Delaware and Greater Philadelphia — bakeries, contractors, mediators, beauty pros, and similar operators who need bookings and qualified leads, not another template.
 
 What I do:
 • Site That Books (from $2,400) — mobile-first custom site, service pages, booking/inquiry form, basic SEO, hosting handoff (typically 3–4 weeks)

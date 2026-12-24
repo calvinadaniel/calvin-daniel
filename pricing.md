@@ -61,6 +61,7 @@ Starting prices for custom websites and light automation for local service busin
 
 ## Notes
 
+- Service area: primarily Delaware and Greater Philadelphia; projects elsewhere in the United States too.
 - Prices are starting points in USD. Scope, integrations, and content volume can change the quote.
 - Contact: https://calvindaniel.com/#contact
 - Email: info@calvindaniel.com
