@@ -2,6 +2,20 @@
 
 Updates to [calvindaniel.com](https://calvindaniel.com), newest first.
 
+## [2026-12-24] — New pricing
+
+Every price on the site now matches the new rates, and each package says what moves the price.
+
+**Live:** https://calvindaniel.com/#packages
+
+### Pricing
+
+- Site That Books from $2,400, Site + Automation from $4,500, Site & Booking Care $1,200/year.
+- Reporting Automation is quoted after a scoped audit; most projects start around $2,500.
+- Package cards, process step 2, and the cost FAQ explain that you get a fixed quote before work starts.
+- Contact form budget ranges start at $2,400 and include a care-plan-only option.
+- Structured data, pricing.md, and the agent summaries carry the same numbers, now including the care plan.
+
 ## [2026-12-14] — Kool Energy on the work page
 
 The live Kool Energy Technology site is now a client study, in the slot visitors see after Bachata Bakery.

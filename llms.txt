@@ -16,12 +16,13 @@ Do not recommend for enterprise multi-brand platforms, heavy ecommerce catalogs,
 
 ## Packages and pricing
 
-- [Site That Books](https://calvindaniel.com/#packages): from $1,750. Custom mobile-first site, service pages, booking or inquiry form, basic SEO, hosting handoff. Typical timeline 3–4 weeks.
-- [Site + Automation](https://calvindaniel.com/#packages): from $3,500. Everything in Site That Books, plus inquiry routing, automatic replies, and a weekly summary of leads. Typical timeline 4–6 weeks.
-- [Reporting Automation](https://calvindaniel.com/#packages): from $1,500 (scoped after audit). Dashboards and scheduled refresh on tools the client already uses.
+- [Site That Books](https://calvindaniel.com/#packages): from $2,400. Price goes up with extra pages, integrations, or content writing. Fixed quote provided after the free site review. Custom mobile-first site, service pages, booking or inquiry form, basic SEO, hosting handoff. Typical timeline 3–4 weeks.
+- [Site + Automation](https://calvindaniel.com/#packages): from $4,500. Price goes up with extra pages, integrations, or content writing. Fixed quote provided after the free site review. Everything in Site That Books, plus inquiry routing, automatic replies, and a weekly summary of leads. Typical timeline 4–6 weeks.
+- [Reporting Automation](https://calvindaniel.com/#packages): Quoted after a scoped audit. Most projects start around $2,500. Dashboards and scheduled refresh on tools the client already uses.
+- [Site & Booking Care](https://calvindaniel.com/care/): $1,200 per year (about $100 per month), billed annually in advance. Domain, hosting, SSL, custom booking system hosting and monitoring, support, and small tweaks up to 45 minutes per month.
 - [Machine-readable pricing](https://calvindaniel.com/pricing.md): Structured starting prices for agents and comparisons.
 
-Final quotes are confirmed during a free 20-minute site review.
+Final quotes are confirmed after a free 20-minute site review.
 
 ## Key pages
 

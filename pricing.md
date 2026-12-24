@@ -1,12 +1,13 @@
 # Pricing — Calvin Daniel
 
-Last updated: 2026-11-07
+Last updated: 2026-12-24
 
 Starting prices for custom websites and light automation for local service businesses. Final quotes are confirmed after a free 20-minute site review.
 
 ## Site That Books
 
-- Price: from $1,750 (one-time)
+- Price: from $2,400 (one-time)
+- Price goes up with extra pages, integrations, or content writing. Fixed quote provided after the free site review.
 - Timeline: typically 3 to 4 weeks
 - Best for: Solo practitioners and local service businesses
 - Includes:
@@ -18,7 +19,8 @@ Starting prices for custom websites and light automation for local service busin
 
 ## Site + Automation
 
-- Price: from $3,500 (one-time)
+- Price: from $4,500 (one-time)
+- Price goes up with extra pages, integrations, or content writing. Fixed quote provided after the free site review.
 - Timeline: typically 4 to 6 weeks
 - Best for: Businesses that already get inquiries but lose some of them
 - Includes:
@@ -29,7 +31,7 @@ Starting prices for custom websites and light automation for local service busin
 
 ## Reporting Automation
 
-- Price: from $1,500 (scoped after audit)
+- Price: Quoted after a scoped audit. Most projects start around $2,500.
 - Timeline: depends on data sources and tools
 - Best for: Teams that rebuild the same weekly or monthly report by hand
 - Includes:
@@ -38,7 +40,7 @@ Starting prices for custom websites and light automation for local service busin
 
 ## Site & Booking Care
 
-- Price: $899/year (about $75/month, billed annually in advance)
+- Price: $1,200 per year (about $100 per month), billed annually in advance
 - Page: https://calvindaniel.com/care/
 - One-pager PDF: `docs/sales/site-booking-care-one-pager.pdf`
 - Best for: Businesses whose website and custom booking system I host and maintain (new launches and renewals)

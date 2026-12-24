@@ -26,7 +26,7 @@ Replace the mailto: link with an embedded HTML form. Required fields:
 - Name (text)
 - Email (email)
 - Project Type (select: AI Workflow Audit / Automation Build / Data Dashboard / Other)
-- Estimated Budget (select: Under $1K / $1K–$3K / $3K–$10K / Let's Talk)
+- Estimated Budget (select: $2,400 to $4,500 / $4,500 to $7,500 / $7,500+ / Care plan only ($1,200/year) / Not sure yet)
 - Timeline (select: ASAP / 1–2 months / 3+ months / Just Exploring)
 - Project Description (textarea, 500 char max)
 - Submit button: "Send Message"

@@ -20,9 +20,9 @@ Websites & booking automation for local service businesses | Custom-coded sites 
 I build custom websites and light automation for local service businesses — bakeries, contractors, mediators, beauty pros, and similar operators who need bookings and qualified leads, not another template.
 
 What I do:
-• Site That Books (from $1,750) — mobile-first custom site, service pages, booking/inquiry form, basic SEO, hosting handoff (typically 3–4 weeks)
-• Site + Automation (from $3,500) — plus inquiry routing, automatic replies, and a weekly lead summary (typically 4–6 weeks)
-• Reporting Automation (from $1,500) — dashboards and scheduled refresh on tools you already use
+• Site That Books (from $2,400) — mobile-first custom site, service pages, booking/inquiry form, basic SEO, hosting handoff (typically 3–4 weeks)
+• Site + Automation (from $4,500) — plus inquiry routing, automatic replies, and a weekly lead summary (typically 4–6 weeks)
+• Reporting Automation (quoted after a scoped audit; most projects start around $2,500) — dashboards and scheduled refresh on tools you already use
 
 I hand-code by default (no theme marketplaces for new Site That Books / Site + Automation work). You own what ships.
 

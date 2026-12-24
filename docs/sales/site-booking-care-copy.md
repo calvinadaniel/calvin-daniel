@@ -1,9 +1,9 @@
 # Site & Booking Care — One-Pager Copy
 
-Last updated: 2026-11-07
+Last updated: 2026-12-24
 
 **Offer name:** Site & Booking Care  
-**Price:** $899/year (about $75/month, billed annually, prepaid)  
+**Price:** $1,200/year (about $100/month, billed annually, prepaid)  
 **Audience:** New proposals and existing clients whose site + booking system I host and maintain
 
 ## Promise

@@ -88,11 +88,11 @@
             {
               "@type": "Offer",
               "priceCurrency": "USD",
-              "price": "1750",
+              "price": "2400",
               "priceSpecification": {
                 "@type": "PriceSpecification",
                 "priceCurrency": "USD",
-                "minPrice": "1750",
+                "minPrice": "2400",
                 "description": "Starting price; final quote after free site review"
               },
               "url": "https://calvindaniel.com/#packages",
@@ -106,11 +106,11 @@
             {
               "@type": "Offer",
               "priceCurrency": "USD",
-              "price": "3500",
+              "price": "4500",
               "priceSpecification": {
                 "@type": "PriceSpecification",
                 "priceCurrency": "USD",
-                "minPrice": "3500",
+                "minPrice": "4500",
                 "description": "Starting price; final quote after free site review"
               },
               "url": "https://calvindaniel.com/#packages",
@@ -124,12 +124,12 @@
             {
               "@type": "Offer",
               "priceCurrency": "USD",
-              "price": "1500",
+              "price": "2500",
               "priceSpecification": {
                 "@type": "PriceSpecification",
                 "priceCurrency": "USD",
-                "minPrice": "1500",
-                "description": "Starting price scoped after audit"
+                "minPrice": "2500",
+                "description": "Quoted after a scoped audit. Most projects start around $2,500."
               },
               "url": "https://calvindaniel.com/#packages",
               "itemOffered": {
@@ -137,6 +137,26 @@
                 "name": "Reporting Automation",
                 "description": "Audit a manual weekly or monthly reporting process, then build dashboards and scheduled data refresh on the tools the client already uses.",
                 "url": "https://calvindaniel.com/#packages"
+              }
+            },
+            {
+              "@type": "Offer",
+              "priceCurrency": "USD",
+              "price": "1200",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "priceCurrency": "USD",
+                "price": "1200",
+                "unitCode": "ANN",
+                "unitText": "year",
+                "description": "Billed annually in advance"
+              },
+              "url": "https://calvindaniel.com/care/",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Site & Booking Care",
+                "description": "Domain renewal, website hosting and SSL, custom booking system hosting and monitoring, maintenance, and limited monthly tweaks.",
+                "url": "https://calvindaniel.com/care/"
               }
             }
           ]
@@ -159,7 +179,7 @@
             "@type": "HowToStep",
             "position": 2,
             "name": "Scope and quote",
-            "text": "Clear package recommendation, timeline, and fixed starting price before any build starts."
+            "text": "After the review, you get a fixed quote based on your scope. The listed price is the starting point, and the quote is what you pay."
           },
           {
             "@type": "HowToStep",
@@ -184,7 +204,7 @@
             "name": "How much does a custom website cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Site That Books starts at $1,750. Site + Automation starts at $3,500. Reporting Automation starts at $1,500 after a scoped audit. Final quotes depend on pages, integrations, and content volume."
+              "text": "Booking-ready websites start at $2,400, and sites with automation (inquiry routing, auto-replies, weekly lead summaries) start at $4,500. The final price depends on the number of pages, integrations, and whether you need content written. After a free 20-minute site review, you get a fixed quote before any work begins. Ongoing hosting and care is $1,200 a year."
             }
           },
           {
@@ -411,7 +431,8 @@
     <div class="grid gap-6 md:grid-cols-2">
       <div data-reveal class="flex flex-col bg-warm-bg dark:bg-navy-dark/30 border-t border-orange rounded-sm p-8">
         <h3 class="font-display text-[clamp(1.8rem,4vw,2.8rem)] leading-[1.0] text-navy-bg dark:text-offwhite tracking-wide mb-2">Site That Books</h3>
-        <p class="font-mono text-[0.85rem] tracking-[0.08em] uppercase text-orange mb-6">From $1,750</p>
+        <p class="font-mono text-[0.85rem] tracking-[0.08em] uppercase text-orange mb-2">From $2,400</p>
+        <p class="text-navy-bg/60 dark:text-offwhite/60 text-[0.9rem] leading-[1.7] mb-6">Price goes up with extra pages, integrations, or content writing. You get a fixed quote before any work starts.</p>
         <dl class="flex flex-col gap-4 flex-1">
           <div>
             <dt class="font-mono text-[0.65rem] tracking-[0.15em] uppercase text-orange mb-1">Who it is for</dt>
@@ -432,7 +453,8 @@
       </div>
       <div data-reveal class="flex flex-col bg-warm-bg dark:bg-navy-dark/30 border-t border-orange rounded-sm p-8">
         <h3 class="font-display text-[clamp(1.8rem,4vw,2.8rem)] leading-[1.0] text-navy-bg dark:text-offwhite tracking-wide mb-2">Site + Automation</h3>
-        <p class="font-mono text-[0.85rem] tracking-[0.08em] uppercase text-orange mb-6">From $3,500</p>
+        <p class="font-mono text-[0.85rem] tracking-[0.08em] uppercase text-orange mb-2">From $4,500</p>
+        <p class="text-navy-bg/60 dark:text-offwhite/60 text-[0.9rem] leading-[1.7] mb-6">Price goes up with extra pages, integrations, or content writing. You get a fixed quote before any work starts.</p>
         <dl class="flex flex-col gap-4 flex-1">
           <div>
             <dt class="font-mono text-[0.65rem] tracking-[0.15em] uppercase text-orange mb-1">Who it is for</dt>
@@ -455,7 +477,8 @@
     <div data-reveal class="mt-10 max-w-[720px] mx-auto text-center rounded-sm border border-navy-bg/10 dark:border-offwhite/10 bg-warm-bg dark:bg-navy-dark/30 p-6 md:p-8">
       <p class="font-mono text-[0.7rem] tracking-[0.18em] uppercase text-orange mb-2">Ongoing</p>
       <h3 class="font-display text-[1.5rem] text-navy-bg dark:text-offwhite tracking-wide mb-2">Site &amp; Booking Care</h3>
-      <p class="font-mono text-[0.85rem] tracking-[0.08em] uppercase text-orange mb-3">$899 / year</p>
+      <p class="font-mono text-[0.85rem] tracking-[0.08em] uppercase text-orange mb-2">$1,200/year</p>
+      <p class="text-navy-bg/60 dark:text-offwhite/60 text-[0.9rem] leading-[1.7] mb-3">(about $100/month)</p>
       <p class="text-navy-bg/60 dark:text-offwhite/60 text-[0.95rem] leading-[1.7]">Domain, hosting, SSL, and managed custom booking &mdash; so the site stays live and appointments keep landing.</p>
       <div class="mt-4">
         <a href="care/" class="inline-flex items-center gap-2 font-mono text-[0.75rem] tracking-[0.1em] uppercase text-orange hover:opacity-80 transition-colors">See what Care includes &rarr;</a>
@@ -464,7 +487,8 @@
     <div data-reveal class="mt-16 max-w-[640px] mx-auto text-center">
       <p class="font-mono text-[0.7rem] tracking-[0.18em] uppercase text-orange mb-2">Also offered</p>
       <h3 class="font-display text-[1.4rem] text-navy-bg dark:text-offwhite tracking-wide mb-2">Reporting Automation</h3>
-      <p class="font-mono text-[0.75rem] tracking-[0.08em] uppercase text-orange mb-3">From $1,500</p>
+      <p class="font-mono text-[0.75rem] tracking-[0.08em] uppercase text-orange mb-2">Quoted after a scoped audit</p>
+      <p class="text-navy-bg/60 dark:text-offwhite/60 text-[0.9rem] leading-[1.7] mb-3">Most projects start around $2,500.</p>
       <p class="text-navy-bg/60 dark:text-offwhite/60 text-[0.95rem] leading-[1.7]">For teams that build the same weekly or monthly report by hand. I audit the process, then build dashboards and scheduled data refresh on the tools you already use.</p>
       <div class="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2">
         <a href="pricing.md" class="inline-flex items-center gap-2 font-mono text-[0.75rem] tracking-[0.1em] uppercase text-navy-bg/50 dark:text-offwhite/50 hover:text-orange transition-colors">Full pricing details &rarr;</a>
@@ -491,7 +515,7 @@
       <li data-reveal class="flex flex-col bg-warm-section dark:bg-navy-dark/30 border-t border-orange rounded-sm p-8">
         <span class="font-mono text-[0.65rem] tracking-[0.2em] uppercase text-orange mb-3">02</span>
         <h3 class="font-display text-[1.4rem] text-navy-bg dark:text-offwhite tracking-wide mb-3">Scope and quote</h3>
-        <p class="text-navy-bg/60 dark:text-offwhite/60 text-[0.95rem] leading-[1.7]">You get a clear package recommendation, timeline, and fixed starting price before any build starts.</p>
+        <p class="text-navy-bg/60 dark:text-offwhite/60 text-[0.95rem] leading-[1.7]">After the review, you get a fixed quote based on your scope. The listed price is the starting point, and the quote is what you pay.</p>
       </li>
       <li data-reveal class="flex flex-col bg-warm-section dark:bg-navy-dark/30 border-t border-orange rounded-sm p-8">
         <span class="font-mono text-[0.65rem] tracking-[0.2em] uppercase text-orange mb-3">03</span>
@@ -599,7 +623,7 @@
         </h3>
         <div class="faq-accordion__panel" id="faq-a1" role="region" aria-labelledby="faq-q1">
           <div class="faq-accordion__panel-inner">
-            <p class="faq-accordion__answer">Site That Books starts at $1,750. Site + Automation starts at $3,500. Reporting Automation starts at $1,500 after a scoped audit. Final quotes depend on pages, integrations, and content volume.</p>
+            <p class="faq-accordion__answer">Booking-ready websites start at $2,400, and sites with automation (inquiry routing, auto-replies, weekly lead summaries) start at $4,500. The final price depends on the number of pages, integrations, and whether you need content written. After a free 20-minute site review, you get a fixed quote before any work begins. Ongoing hosting and care is $1,200 a year.</p>
           </div>
         </div>
       </div>
@@ -720,10 +744,10 @@
             <label class="contact-form__label" for="cf-budget">Estimated Budget</label>
             <select class="contact-form__select" id="cf-budget" name="budget" required>
               <option value="" disabled selected>Select&hellip;</option>
-              <option>Under $1K</option>
-              <option>$1K&ndash;$3K</option>
-              <option>$3K&ndash;$10K</option>
-              <option>Let's Talk</option>
+              <option>$2,400 to $4,500</option>
+              <option>$4,500 to $7,500</option>
+              <option>$7,500+</option>
+              <option>Care plan only ($1,200/year)</option>
               <option>Not sure yet</option>
             </select>
           </div>
