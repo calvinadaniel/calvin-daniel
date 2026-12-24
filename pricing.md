@@ -42,7 +42,6 @@ Starting prices for custom websites and light automation for local service busin
 
 - Price: $1,200 per year (about $100 per month), billed annually in advance
 - Page: https://calvindaniel.com/care/
-- One-pager PDF: `docs/sales/site-booking-care-one-pager.pdf`
 - Best for: Businesses whose website and custom booking system I host and maintain (new launches and renewals)
 - Includes:
   - Domain renewal
