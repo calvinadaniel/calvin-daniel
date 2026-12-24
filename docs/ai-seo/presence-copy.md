@@ -17,7 +17,7 @@ Websites & booking automation for local service businesses in Delaware & Greater
 ### About (paste into LinkedIn About)
 
 ```
-I build custom websites and light automation for local service businesses, primarily in Delaware and Greater Philadelphia — bakeries, contractors, mediators, beauty pros, and similar operators who need bookings and qualified leads, not another template.
+I build custom websites and light automation for local service businesses — bakeries, contractors, mediators, beauty pros, and similar operators who need bookings and qualified leads, not another template. I'm based in Delaware and primarily serve Delaware and Greater Philadelphia.
 
 What I do:
 • Site That Books (from $2,400) — mobile-first custom site, service pages, booking/inquiry form, basic SEO, hosting handoff (typically 3–4 weeks)
@@ -48,7 +48,7 @@ Post one per week. Attach the client screenshot from `/work/` when you publish.
 ```
 Custom website for a local bakery: demand control without turning customers away by hand.
 
-Bachata Bakery is a one-person kitchen. Orders used to bury capacity — with no clean way to pause demand.
+Bachata Bakery is a one-person kitchen in Delaware. Orders used to bury capacity — with no clean way to pause demand.
 
 I built a custom-coded storefront (no templates) with a scheduled presale window that opens and closes ordering automatically, plus dynamic order forms and SEO.
 
@@ -63,7 +63,7 @@ More work: https://calvindaniel.com/work/
 ```
 Website + inquiry routing for a local contractor: trust before the first call.
 
-Homeowners needed licensing and lead-safe proof before they dialed — and leads needed to reach the right person.
+For this New York contractor, homeowners needed licensing and lead-safe proof before they dialed — and leads needed to reach the right person.
 
 I shipped a WordPress site that surfaces licensing and EPA lead-safe certification across three jurisdictions, six service lines, and a service-aware inquiry form that routes each lead.
 
@@ -78,7 +78,7 @@ More work: https://calvindaniel.com/work/
 ```
 Custom intake website for a solo mediator competing with larger firms.
 
-An independent mediator needed the same digital authority as a full firm — without their staff or budget.
+An independent mediator in Delaware needed the same digital authority as a full firm — without their staff or budget.
 
 I built a WordPress site with a custom client-intake form, mobile-first layout, and fast load times, with credibility signals up front.
 
