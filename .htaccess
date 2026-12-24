@@ -1,0 +1,8 @@
+# Have browsers check for a new version of each page on every visit,
+# so updates show up right after a deploy. Unchanged pages still load
+# from the browser's copy (304 Not Modified).
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|md|txt|xml)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
