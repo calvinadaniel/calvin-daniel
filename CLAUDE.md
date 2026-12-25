@@ -8,6 +8,13 @@
 - Dark/light mode driven by a [data-theme] attribute on <html> — do not change this mechanism
 - Images: use WebP where possible; always include width/height attributes to prevent CLS
 
+## Default Method: Ponytail
+Use the `ponytail` skill (level: full) for all web development tasks. If it is not installed, follow its core rules:
+- Make the smallest change that fully solves the task; name anything skipped instead of building it
+- Reuse what is in this codebase first, then native HTML/CSS/JS, before writing new code
+- Never cut validation, error handling, security, accessibility, or anything asked for
+- The other rules in this file still apply and win on conflict
+
 ## Active Audit Changes (Priority Order)
 Work through these in sequence. Mark each done when complete.
 
