@@ -2403,8 +2403,11 @@ video {
   transform: translateY(28px);
   transition: opacity 0.7s ease-out, transform 0.7s ease-out;
 }
-[data-reveal][data-dir='left']  { transform: translateX(-36px); }
-[data-reveal][data-dir='right'] { transform: translateX(36px); }
+/* Sideways reveals start at 768px: phone margins are narrower than 36px, so they caused sideways scroll */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  [data-reveal][data-dir='left']  { transform: translateX(-36px); }
+  [data-reveal][data-dir='right'] { transform: translateX(36px); }
+}
 [data-reveal].revealed { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   [data-reveal] { opacity: 1; transform: none; transition: none; }
@@ -2480,7 +2483,7 @@ footer .logo-light, footer .logo-dark { height: 3.15rem; }
 .bq-chart__slider {
   -webkit-appearance: none;
   appearance: none;
-  width: 140px;
+  width: 110px;
   height: 4px;
   border-radius: 2px;
   outline: none;
@@ -2490,8 +2493,8 @@ footer .logo-light, footer .logo-dark { height: 3.15rem; }
 .dark .bq-chart__slider { background: #2A3545; }
 .bq-chart__slider::-webkit-slider-thumb {
   -webkit-appearance: none;
-  width: 16px;
-  height: 16px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   cursor: pointer;
   border: 2px solid #FEFCF9;
@@ -2500,8 +2503,8 @@ footer .logo-light, footer .logo-dark { height: 3.15rem; }
 }
 .dark .bq-chart__slider::-webkit-slider-thumb { border-color: #141A22; background: #5B8FD9; }
 .bq-chart__slider::-moz-range-thumb {
-  width: 16px;
-  height: 16px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   cursor: pointer;
   border: 2px solid #FEFCF9;
@@ -2551,3 +2554,55 @@ footer .logo-light, footer .logo-dark { height: 3.15rem; }
 /* Tailwind utilities used by the BQ section but absent from the compiled build */
 .mt-5 { margin-top: 1.25rem; }
 .cursor-crosshair { cursor: crosshair; }
+
+/* Off-canvas menu scrolls when the screen is short (phone held sideways) */
+#off-canvas-nav { overflow-y: auto; }
+
+/* Tap targets: at least 24px (WCAG 2.2) */
+a.inline-flex { min-height: 1.5rem; }
+footer .flex-wrap a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  min-height: 1.5rem;
+}
+
+/* ── Layout utilities used in the HTML but missing from the compiled file above ── */
+.gap-x-5 { column-gap: 1.25rem; }
+.gap-x-6 { column-gap: 1.5rem; }
+.gap-y-2 { row-gap: 0.5rem; }
+.mt-6 { margin-top: 1.5rem; }
+.pr-6 { padding-right: 1.5rem; }
+.pb-2 { padding-bottom: 0.5rem; }
+.overflow-x-auto { overflow-x: auto; }
+.w-auto { width: auto; }
+.ml-2 { margin-left: 0.5rem; }
+.text-\[clamp\(2\.8rem\,8vw\,4\.5rem\)\] { font-size: clamp(2.8rem, 8vw, 4.5rem); }
+.text-\[clamp\(3rem\,10vw\,6rem\)\] { font-size: clamp(3rem, 10vw, 6rem); }
+.max-w-\[560px\] { max-width: 560px; }
+.max-w-\[700px\] { max-width: 700px; }
+.max-w-\[720px\] { max-width: 720px; }
+.max-w-\[800px\] { max-width: 800px; }
+
+@media (min-width: 640px) {
+  .bq-chart__slider { width: 140px; }
+  .sm\:flex-row { flex-direction: row; }
+  .sm\:items-center { align-items: center; }
+  .sm\:justify-between { justify-content: space-between; }
+}
+
+@media (min-width: 768px) {
+  .md\:items-end { align-items: flex-end; }
+  .md\:col-span-2 { grid-column: span 2 / span 2; }
+  .md\:p-10 { padding: 2.5rem; }
+  .md\:py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .lg\:flex-row { flex-direction: row; }
+  .lg\:justify-between { justify-content: space-between; }
+  .lg\:items-center { align-items: center; }
+  .lg\:items-end { align-items: flex-end; }
+}

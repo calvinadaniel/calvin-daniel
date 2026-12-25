@@ -45,7 +45,7 @@
 .contact-form__textarea {
   width: 100%;
   font-family: 'DM Sans', system-ui, sans-serif;
-  font-size: 0.95rem;
+  font-size: 1rem; /* under 16px, iOS zooms in on focus */
   color: rgb(0 26 77);
   background-color: rgb(250 248 245);
   border: 1px solid rgb(0 26 77 / 0.15);
