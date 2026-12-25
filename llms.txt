@@ -39,7 +39,7 @@ Final quotes are confirmed after a free 20-minute site review.
 - [Privacy](https://calvindaniel.com/privacy/): How inquiry and site data are handled
 - [Running](https://calvindaniel.com/running/): Marathon journey and personal records (personal brand, not a service offering)
 - [Running Analysis App](https://calvindaniel.com/projects/running-analysis-app/): Personal Strava-powered training dashboard
-- [Diamond+](https://calvindaniel.com/projects/elitehitter/): Personal Statcast baseball analytics demo
+- [Diamond+](https://elitehitter-plus.vercel.app/): Personal Statcast baseball analytics demo
 
 ## Contact
 

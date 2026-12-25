@@ -46,7 +46,7 @@ Website prices go up with extra pages, integrations, or content writing. Fixed q
 ## Personal builds (proof of shipping, not client offers)
 
 - Running Analysis / Boston Qualifier projection: https://calvindaniel.com/projects/running-analysis-app/
-- Diamond+ baseball analytics demo: https://calvindaniel.com/projects/elitehitter/
+- Diamond+ baseball analytics demo: https://elitehitter-plus.vercel.app/
 - Running journey page: https://calvindaniel.com/running/
 
 ## FAQ (short answers)
