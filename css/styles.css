@@ -2580,6 +2580,12 @@ footer .flex-wrap a {
 .ml-2 { margin-left: 0.5rem; }
 .text-\[clamp\(2\.8rem\,8vw\,4\.5rem\)\] { font-size: clamp(2.8rem, 8vw, 4.5rem); }
 .text-\[clamp\(3rem\,10vw\,6rem\)\] { font-size: clamp(3rem, 10vw, 6rem); }
+.pb-10 { padding-bottom: 2.5rem; }
+.text-left { text-align: left; }
+.align-middle { vertical-align: middle; }
+.leading-\[1\.6\] { line-height: 1.6; }
+.text-sm { font-size: 0.875rem; }
+.text-\[0\.85rem\] { font-size: 0.85rem; }
 .text-\[1\.6rem\] { font-size: 1.6rem; }
 .h-2\.5 { height: 0.625rem; }
 .max-w-\[560px\] { max-width: 560px; }
@@ -2607,6 +2613,10 @@ footer .flex-wrap a {
   .lg\:justify-between { justify-content: space-between; }
   .lg\:items-center { align-items: center; }
   .lg\:items-end { align-items: flex-end; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-smooth { scroll-behavior: smooth; }
 }
 
 /* ── Color utilities used in the HTML but missing from the compiled file above ── */
